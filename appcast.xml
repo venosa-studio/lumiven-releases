@@ -3,12 +3,12 @@
     <channel>
         <title>Lumiven</title>
         <item>
-            <title>1.4.3</title>
-            <pubDate>Fri, 06 Nov 2026 20:24:08 +0300</pubDate>
-            <sparkle:version>1.4.3</sparkle:version>
-            <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+            <title>1.4.4</title>
+            <pubDate>Sat, 21 Nov 2026 21:09:54 +0300</pubDate>
+            <sparkle:version>1.4.4</sparkle:version>
+            <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/venosa-studio/lumiven-releases/releases/download/macos-v1.4.3/Lumiven-1.4.3.dmg" length="4917934" type="application/octet-stream" sparkle:edSignature="kNqHUn+YnVNNPq1aCYS64sXIncZELfvtHWkn59oWTYZTuP/DWGRIcF+bYSakRdN4wqmoNIGlntzVHnbKeroTCw=="/>
+            <enclosure url="https://github.com/venosa-studio/lumiven-releases/releases/download/macos-v1.4.4/Lumiven-1.4.4.dmg" length="4925305" type="application/octet-stream" sparkle:edSignature="RW2tBPjGwvXpSbPOP/1/BR4Yp6P6tHriKfQW2Ckg42gRFYrcnwxjPVCS08svXJRCE0ZEdRZdqq64CQBTQdx5Dw=="/>
         </item>
     </channel>
 </rss>
